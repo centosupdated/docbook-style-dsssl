@@ -1,6 +1,6 @@
 Name: docbook-style-dsssl
 Version: 1.79
-Release: 16%{?dist}
+Release: 17%{?dist}
 Group: Applications/Text
 
 Summary: Norman Walsh's modular stylesheets for DocBook
@@ -68,6 +68,9 @@ fi
 exit 0
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.79-17
+- Mass rebuild 2013-12-27
+
 * Mon Jul 29 2013 Ondrej Vasik <ovasik@redhat.com>  - 1.79-16
 - use DMIT (modified MIT) as a license for the
   stylesheets (#988715)
